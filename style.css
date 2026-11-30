@@ -108,6 +108,41 @@ a:hover { background: var(--accent); }
   letter-spacing: 0.08em;
 }
 
+/* My Job Glasses interviews: two cards side by side, stacked on small screens. */
+.interviews {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+.interviews .card { margin: 0; }
+.interview .num {
+  display: inline-block;
+  margin: 0 0 8px;
+  padding: 0 8px;
+  background: var(--accent);
+  border: 1px solid var(--line);
+  font-size: 14px;
+  font-weight: bold;
+}
+.interview h3 { margin: 0; font-size: 19px; }
+.interview dl { margin: 12px 0 0; }
+.interview dt {
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-top: 12px;
+}
+.interview dd { margin: 2px 0 0; }
+
+/* Inline placeholder value: replace the text and remove the span. */
+.fill {
+  color: #C0392B;
+  text-decoration: underline dashed #C0392B;
+  text-underline-offset: 3px;
+}
+
 footer {
   padding-bottom: 40px;
   color: var(--muted);

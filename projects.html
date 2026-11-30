@@ -41,7 +41,7 @@
         <li>AES</li>
         <li>Swing</li>
       </ul>
-
+      <br>
       <h3>Goal</h3>
       <p>
         Build a chat server where many clients talk in private rooms,
@@ -61,15 +61,16 @@
 
       <h3>Result</h3>
       <p>
-        A working encrypted chat in about 1,000 lines of Java, built over 37 commits in one month,
+        A working encrypted chat in about 1,000 lines of Java, built over 37 commits in two month,
         with a written report on the security choices.
       </p>
 
       <h3>What I learnt</h3>
-      <p>
-        Security is a design decision, not a feature you add at the end.
-        I now think about what the client is allowed to see in every API I write.
-      </p>
+      <ul>
+        <li>Understanding the Socket concept in networking</li>
+        <li>Craft an architecture that is scalable and allows features to be easily added</li>
+        <li>The weight of security with chat applications</li>
+      </ul>
     </div>
 
     <div class="card">
@@ -80,7 +81,7 @@
         <li>Cryptography</li>
         <li>JUnit 5</li>
       </ul>
-
+      <br>
       <h3>Goal</h3>
       <p>
         Implement the DES block cipher by hand, without any crypto library,
@@ -104,10 +105,10 @@
       </p>
 
       <h3>What I learnt</h3>
-      <p>
-        Testing each small piece first made the full cipher much easier to debug.
-        It also showed me why real projects should never roll their own crypto.
-      </p>
+      <ul>
+        <li>Regression testing with JUnit</li>
+        <li>Global understanding of encryption algorithms</li>
+      </ul>
     </div>
 
     <p class="meta">The source code of both projects is in private repositories, available on request.</p>

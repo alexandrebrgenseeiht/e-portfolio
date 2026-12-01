@@ -160,6 +160,27 @@ a:hover { background: var(--accent); }
 .button::after { content: " \2197"; }
 .button:hover { background: #444444; color: var(--bg); }
 
+/* PDF preview: click the name to unfold the document, no JavaScript. */
+.files li { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px; }
+.pdf { flex: 0 1 auto; }
+.pdf[open] { flex-basis: 100%; }
+.pdf summary {
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  width: fit-content;
+}
+.pdf summary:hover { background: var(--accent); }
+.pdf object {
+  display: block;
+  width: 100%;
+  height: 80vh;
+  margin: 8px 0 4px;
+  border: 1px solid var(--line);
+  background: #FFFFFF;
+}
+.pdf-open { font-size: 14px; }
+
 /* Inline placeholder value: replace the text and remove the span. */
 .fill {
   color: #C0392B;

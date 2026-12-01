@@ -181,6 +181,16 @@ a:hover { background: var(--accent); }
 }
 .pdf-open { font-size: 14px; }
 
+/* Pitch video: plain dark box until played, no thumbnail. */
+.pitch {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-top: 12px;
+  background: var(--text);
+  border: 2px solid var(--line);
+}
+
 /* Inline placeholder value: replace the text and remove the span. */
 .fill {
   color: #C0392B;

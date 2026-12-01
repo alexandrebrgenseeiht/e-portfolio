@@ -54,8 +54,15 @@
 
     <h2>Elevator pitch</h2>
     <div class="todo">
-      Pitch video (3 min): add the link or embed here once it is recorded.
+      Pitch video (3 min): add it as <code>files/pitch.mp4</code>.
     </div>
+    <!-- No poster and preload="none": the browser fetches nothing, not even the first
+         frame, until the visitor presses play, so no thumbnail is generated or cached. -->
+    <video class="pitch" controls preload="none" playsinline>
+      <source src="files/pitch.mp4" type="video/mp4">
+      <a href="files/pitch.mp4">Watch the pitch video</a>
+    </video>
+    <p class="meta">The video loads only when you press play.</p>
   </main>
 
   <footer>Alexandre Brugerolle, 2026</footer>

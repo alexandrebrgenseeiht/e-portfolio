@@ -1,0 +1,214 @@
+:root {
+  --bg: #fffff6;
+  --accent: #9CFFAA;
+  --text: #1C1C1C;
+  --muted: #5A5A5A;
+  --line: #1C1C1C;
+  --wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='8' viewBox='0 0 24 8'%3E%3Cpath d='M-12 6 C-6 6 -6 2 0 2 C6 2 6 6 12 6 C18 6 18 2 24 2 C30 2 30 6 36 6' fill='none' stroke='%231C1C1C' stroke-width='2'/%3E%3C/svg%3E");
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+header, main, footer {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+header { padding-top: 40px; }
+
+.name {
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin: 0 0 16px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-bottom: 20px;
+  background: var(--wave) repeat-x left bottom;
+}
+
+nav a {
+  color: var(--text);
+  text-decoration: none;
+  padding: 4px 10px;
+  border: 1px solid transparent;
+}
+
+nav a:hover { border-color: var(--line); }
+
+nav a.active {
+  background: var(--accent);
+  border-color: var(--line);
+  font-weight: bold;
+}
+
+main { padding-top: 32px; padding-bottom: 48px; }
+
+h1 { font-size: 34px; line-height: 1.2; margin: 0 0 12px; }
+h2 { font-size: 21px; margin: 40px 0 8px; }
+h3 { font-size: 17px; margin: 24px 0 4px; }
+
+.lead { font-size: 20px; margin-top: 0; }
+
+.highlight {
+  background: var(--accent);
+  padding: 0 4px;
+}
+
+a { color: var(--text); text-decoration-color: var(--text); text-underline-offset: 3px; }
+a:hover { background: var(--accent); }
+
+.meta { color: var(--muted); font-size: 15px; margin: 0 0 8px; }
+
+.tags { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 8px 0 0; list-style: none; }
+.tags li { border: 1px solid var(--line); padding: 1px 8px; font-size: 14px; }
+
+.card {
+  border: 2px solid var(--line);
+  background: #FFFFFF;
+  padding: 16px 20px;
+  margin: 16px 0;
+}
+
+.card h2, .card h3 { margin-top: 0; }
+
+.files { list-style: none; padding: 0; margin: 8px 0 0; }
+.files li { padding: 6px 0; border-bottom: 1px solid #DDDDCC; }
+
+.photo { width: 160px; height: 160px; object-fit: cover; border: 2px solid var(--line); }
+
+/* Placeholders: remove the class once the real content is in. */
+.todo {
+  border: 2px dashed #C0392B;
+  background: #FFF4F2;
+  padding: 10px 14px;
+  margin: 12px 0;
+}
+.todo::before {
+  content: "TO FILL";
+  display: block;
+  font-size: 12px;
+  font-weight: bold;
+  color: #C0392B;
+  letter-spacing: 0.08em;
+}
+
+/* My Job Glasses interviews: two cards side by side, stacked on small screens. */
+.interviews {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+.interviews .card { margin: 0; }
+.interview .num {
+  display: inline-block;
+  margin: 0 0 8px;
+  padding: 0 8px;
+  background: var(--accent);
+  border: 1px solid var(--line);
+  font-size: 14px;
+  font-weight: bold;
+}
+.interview h3 { margin: 0; font-size: 19px; }
+.interview dl { margin: 12px 0 0; }
+.interview dt {
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-top: 12px;
+}
+.interview dd { margin: 2px 0 0; }
+
+.interview-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.button {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 3px;
+  background: var(--text);
+  color: var(--bg);
+  font-size: 12px;
+  font-weight: bold;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+/* Arrow tells the user the link opens another site. */
+.button::after { content: " \2197"; }
+.button:hover { background: #444444; color: var(--bg); }
+
+/* PDF preview: click the name to unfold the document, no JavaScript. */
+.files li { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px; }
+.pdf { flex: 0 1 auto; }
+.pdf[open] { flex-basis: 100%; }
+.pdf summary {
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  width: fit-content;
+}
+.pdf summary:hover { background: var(--accent); }
+.pdf object {
+  display: block;
+  width: 100%;
+  height: 80vh;
+  margin: 8px 0 4px;
+  border: 1px solid var(--line);
+  background: #FFFFFF;
+}
+.pdf-open { font-size: 14px; }
+
+/* Pitch video: plain dark box until played, no thumbnail. */
+.pitch {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-top: 12px;
+  background: var(--text);
+  border: 2px solid var(--line);
+}
+
+/* Inline placeholder value: replace the text and remove the span. */
+.fill {
+  color: #C0392B;
+  text-decoration: underline dashed #C0392B;
+  text-underline-offset: 3px;
+}
+
+footer {
+  padding-bottom: 40px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* Wave drawn inside the content box so it matches the nav one. */
+footer::before {
+  content: "";
+  display: block;
+  height: 8px;
+  margin-bottom: 12px;
+  background: var(--wave) repeat-x left center;
+}
